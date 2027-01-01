@@ -1,26 +1,18 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "user": "mhanikbd",
   "from": "2025-12-28",
-  "to": "2026-12-31",
-  "total": 155,
-  "activeDays": 82,
-  "longest": 28,
-  "current": 28,
-  "repos": 11,
+  "to": "2027-01-01",
+  "total": 157,
+  "activeDays": 83,
+  "longest": 29,
+  "current": 29,
+  "repos": 10,
   "stars": 0,
   "languages": [
     {
-      "name": "Java",
-      "bytes": 1621488
-    },
-    {
       "name": "JavaScript",
-      "bytes": 788896
-    },
-    {
-      "name": "TypeScript",
-      "bytes": 635963
+      "bytes": 819520
     },
     {
       "name": "Blade",
@@ -31,12 +23,12 @@
       "bytes": 209627
     },
     {
-      "name": "CSS",
-      "bytes": 121846
+      "name": "HTML",
+      "bytes": 138679
     },
     {
-      "name": "HTML",
-      "bytes": 102274
+      "name": "CSS",
+      "bytes": 111209
     },
     {
       "name": "Python",
@@ -47,24 +39,8 @@
       "bytes": 15131
     },
     {
-      "name": "PowerShell",
-      "bytes": 12308
-    },
-    {
       "name": "Inno Setup",
       "bytes": 6700
-    },
-    {
-      "name": "Dockerfile",
-      "bytes": 2219
-    },
-    {
-      "name": "PLpgSQL",
-      "bytes": 1792
-    },
-    {
-      "name": "Shell",
-      "bytes": 1755
     },
     {
       "name": "Batchfile",
